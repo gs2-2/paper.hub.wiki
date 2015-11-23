@@ -1,5 +1,5 @@
 **Pages:**
 * [[Home]]
-  * [[Developer Documentation|Developer-Documentation]]
-  * [[Admin Documentation|Admin-Documentation]]
-  * [[User Documentation|User-Documentation]]
+* [[Developer Documentation|Developer-Documentation]]
+* [[Admin Documentation|Admin-Documentation]]
+* [[User Documentation|User-Documentation]]
