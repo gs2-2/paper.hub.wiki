@@ -17,12 +17,19 @@ Auf Linux einfach folgendes ins Terminal hauen:
 
 Auf Windows wird dafür ein Client (zB [PuTTY](http://www.putty.org/)) benötigt.
 
-Ein Clone des paper.hub-Repositorys liegt unter `/opt/paper.hub/` (`cd /opt/paper.hub`).
+Ein Clone des paper.hub-Repositorys liegt unter `/opt/paper.hub/`.
 Hier können die üblichen git commands verwendet werden:
 
 * Aktuellste Version holen:    `git pull origin`
 * Auf anderen Branch wechseln: `git checkout <BRANCHNAME>`
 
+Der node Server läuft im Hintergrund via `pm2`, und wird beim booten bereits gestartet.
+Falls der Server manuell gestartet oder gestoppt werden muss:
+
+    sudo pm2 start /opt/paper.hub/index.js --watch -n paper.hub
+    sudo pm2 stop paper.hub
+
+Änderungen an Dateien im Projektordner (zB durch `git pull`) lassen den node Server automatisch neu starten.
 
 ## External Ressources
 * [Roadmap](https://trello.com/b/ccnekuKK/)
