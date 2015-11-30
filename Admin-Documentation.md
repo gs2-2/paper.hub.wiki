@@ -25,4 +25,4 @@ Stopping the server is equally simple: `pm2 stop paper.hub`.
 ## Launching paper.hub at startup
 Add the following line at the end of `/etc/rc.local`:
 
-    sudo pm2 start /opt/paper.hub/index.js
+    sudo pm2 start /opt/paper.hub/index.js -n paper.hub
