@@ -3,4 +3,26 @@ On Ubuntu Trusty (14.04) the installation is handled via the bundled install scr
 
     sudo ./install_ubuntu-trusty.sh
 
-in the projects root folder.
+in the projects root folder, and wait a while.
+
+For other platforms you are very welcome to port this installation script. ;)
+
+## Starting the server
+The current working directory beeing the projects root folder, simply run `npm start`.
+
+If your installation is in a folder where your current user has no write access, run it with `sudo`.
+
+## Starting the server as a service
+Alternatively `pm2` may be used to start the nodejs server as a service.
+This allows running in the background, and restarting node when files have changed.
+To install, run 
+
+    sudo npm install -g pm2
+
+Then, you can start the server with `pm2 start -n paper.hub <pathToInstallation>/index.js`.
+Stopping the server is equally simple: `pm2 stop paper.hub`.
+
+## Launching paper.hub at startup
+Add the following line at the end of `/etc/rc.local`:
+
+    sudo pm2 start /opt/paper.hub/index.js
