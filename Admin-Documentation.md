@@ -14,7 +14,7 @@ If your installation is in a folder where your current user has no write access,
 
 ## Starting the server as a service
 Alternatively `pm2` may be used to start the nodejs server as a service.
-This allows running in the background, and restarting node when files have changed.
+This allows running in the background, starting on startup, and restarting node when files have changed.
 To install, run 
 
     sudo npm install -g pm2
@@ -23,6 +23,9 @@ Then, you can start the server with `pm2 start -n paper.hub <pathToInstallation>
 Stopping the server is equally simple: `pm2 stop paper.hub`.
 
 ## Launching paper.hub at startup
-Add the following line at the end of `/etc/rc.local`:
+If pm2 was installed, execute the following commands:
 
-    sudo pm2 start <pathToInstallation>/index.js -n paper.hub
+    sudo -E pm2 start <pathToInstallation>/index.js \
+        --name paper.hub \
+        --log <pathToInstallation>/paperhub.log
+    sudo -E pm2 startup
