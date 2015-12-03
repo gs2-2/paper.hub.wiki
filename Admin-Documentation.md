@@ -29,3 +29,4 @@ If pm2 was installed, execute the following commands:
         --name paper.hub \
         --log <pathToInstallation>/paperhub.log
     sudo -E pm2 startup
+    sudo -E pm2 save
