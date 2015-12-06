@@ -1,13 +1,8 @@
 ## Development Environment
-* **Version Control:**
-Git(Hub) is used for version control, using the [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow).
+- [`browser-sync`](https://www.npmjs.com/package/browser-sync) ist ganz praktisch, um am Layout zu schrauben. Das setzt einen Proxy auf, über den alle Verbundenen Clients synchronisiert werden. Dadurch lassen sich verschiedene Browser & Auflösungen schnell testen.
+Nachdem paper.hub mit dem express server läuft (auf port 8080) folgendes eingeben:
 
-* Please use the [airbnb code style](https://github.com/airbnb/javascript). Use
-  * `'` for strings
-  * hard tabs, not spaces for indentation
-  * [JSdoc](https://en.wikipedia.org/wiki/JSDoc) to annotate every non-trivial function
-
-* Dependencies are resolved with `npm` and `bower`.
+        browser-sync start --proxy="localhost:8080" --files="public/*, public/css/*, public/img/*, public/js/*"
 
 ## Working on the Project Server
 Es ist möglich sich über SSH mit dem Server zu verbinden. Dazu muss man im Uni-Netz eingeloggt sein.
@@ -26,11 +21,11 @@ Hier können die üblichen git commands verwendet werden:
 Der node Server läuft im Hintergrund via `pm2`, und wird beim booten bereits gestartet.
 Falls der Server manuell gestartet oder gestoppt werden muss:
 
-    sudo pm2 start /opt/paper.hub/index.js --watch -n paper.hub
+    sudo pm2 start paper.hub
     sudo pm2 stop paper.hub
+    sudo pm2 reload paper.hub
 
-Änderungen an Dateien im Projektordner (zB durch `git pull`) lassen den node Server automatisch neu starten.
-
+[Es ist auch möglich über `pm2` das git repo zu verwalten!](https://github.com/Unitech/pm2/blob/master/doc/PULL.md)
 ## External Ressources
 * [Roadmap](https://trello.com/b/ccnekuKK/)
 * Pflichtenheft
