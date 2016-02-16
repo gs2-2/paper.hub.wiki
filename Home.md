@@ -1,4 +1,4 @@
-![paper.hub logo](https://github.com/gs2-2/paper.hub/blob/master/public/img/paperhub_logo.png)
+![paper.hub logo](https://github.com/gs2-2/paper.hub/blob/master/public/img/paperhub_logo2.png)
 
 **web portal for publishing interactive scientific articles**
 
