@@ -19,7 +19,7 @@ In the appearing modal select the latex-file of your paper in the field "TeX-fil
 
 ###### Edit your scientific paper
 When the upload has finished, you will be redirected to the editorpage. Don't worry, this can take some time.
-Click on a paragraph in the text to select it. For the selected paragraph you can choose data-files, that shall be displayed dynamically in the scientific paper. Select the file and choose the type of visualization, either "map" or "timeseries". You can add multiple datavisualisation by selecting different paragraphs. It is also possible to add multiple visualisations to the same paragraph by clicking it multiple times. You can delete just added visualisations by clicking "remove this visualisation" in the corresponding panel.
+Click on a paragraph in the text to select it. For the selected paragraph you can choose data-files, that shall be displayed dynamically in the scientific paper. Select the file and choose the type of visualization, either "map" or "timeseries". You can add multiple datavisualisation by selecting different paragraphs. It is also possible to add multiple visualisations to the same paragraph by clicking it multiple times. You can delete just added visualisations by clicking "remove this visualisation" in the corresponding panel. Supported datatypes are: geotiff and tiff up to a size of 4 mb, geojson, json and RData-files containing zoo, xts and sp-objects.
 Having finished the editing of the publication, press "upload datasets". The data-files you have selected will be converted to widgets, that will be part of the publication. This might take some time as well.
 
 ###### Finished upload
