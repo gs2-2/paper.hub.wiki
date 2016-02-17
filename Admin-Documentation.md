@@ -9,7 +9,7 @@ The installation will be placed in the current folder.
 
 #### SSL
 For secure operation the use of SSL encryption is highly recommended.
-For testing purposes it may be disabled in the configuration file, see below.
+For testing purposes it may be disabled in the configuration file.
 
 If you already have a certificate, place it in the projects root folder and name the files `private.key` and `certificate.pem` respectively.
 
@@ -21,14 +21,19 @@ Otherwise you may generate a selfsigned certificate using the following commands
 
 #### Login provider registration
 paper.hub relies on *GitHub*, *LinkedIn* and *Google* as OAuth2 providers for authentification.
-You need to register your a new app at these services, and store the recieved keys in the file `./oauth_keys.js`.
+You need to register a new app at these services, and store the recieved keys in the file `./oauth_keys.js`.
+You will be required to enter a callback URL to your server, which will have the following format:
 
-###### GitHub
-###### LinkedIn
-###### Google
+    https://<your hostname here>/auth/<auth provider>/callback/
+
+- [**GitHub auth registration**](https://github.com/settings/applications/new)
+- [**LinkedIn auth registration**](https://www.linkedin.com/secure/developer?newapp=)
+- Visit the [**Google developer console**](https://console.developers.google.com/) and add an auth application there.
+
 
 ## Configuration
-To configure the applications' ports and such, modify the file `./config.js` to your needs.
+To configure the applications' ports and other options, modify the file `./config.js` to your needs.
+The directory where publication data will be stored my be changed to any path where the executing user has write access. Entering the correct hostname is required for successful authentication.
 
 ## Starting the server
 The current working directory being the projects root folder, simply run `npm start`.
