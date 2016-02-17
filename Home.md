@@ -11,7 +11,3 @@ On these pages the project's documentation can be found:
 * [[Developer Documentation|Developer-Documentation]]
 * [[Admin Documentation|Admin-Documentation]]
 * [[User Documentation|User-Documentation]]
-
-### Project Information
-* 
-* 
